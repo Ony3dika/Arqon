@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: oklch(97.588% 0.01207 248.164);
+  --primary: #cafe47;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-primary: var(--primary);
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.major-mono {
+  font-family: "Major Mono Display", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.questrial {
+  font-family: "Questrial", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.hero-bg {
+  background: url("public/pic1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  isolation: isolate;
+}
+
+.hero-bg::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #0000007e;
+}

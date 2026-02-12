@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="680" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&amp;family=Cormorant+Garamond:ital,wght@0,300;1,300&amp;family=Barlow+Condensed:wght@200;300;400&amp;display=swap');
+    </style>
+
+    <pattern id="floorPattern" patternUnits="userSpaceOnUse" width="24" height="24">
+      <rect width="24" height="24" fill="#ede8df"/>
+      <rect x="0" y="0" width="12" height="12" fill="#e8e0d5"/>
+      <rect x="12" y="12" width="12" height="12" fill="#e8e0d5"/>
+    </pattern>
+
+    <pattern id="shelfHatch" patternUnits="userSpaceOnUse" width="5" height="5">
+      <line x1="0" y1="5" x2="5" y2="0" stroke="#b8a898" stroke-width="0.5"/>
+      <rect width="5" height="5" fill="#f0ebe0"/>
+    </pattern>
+
+    <pattern id="glassPattern" patternUnits="userSpaceOnUse" width="10" height="10">
+      <rect width="10" height="10" fill="rgba(200,230,240,0.25)"/>
+      <line x1="0" y1="0" x2="10" y2="10" stroke="rgba(160,200,220,0.35)" stroke-width="0.5"/>
+    </pattern>
+
+    <filter id="softShadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#a09080" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════ BACKGROUND SHEET ═══ -->
+  <rect width="1200" height="680" fill="#f5f1ea"/>
+
+  <!-- Subtle grain texture overlay -->
+  <rect width="1200" height="680" fill="none" stroke="#e0d8cc" stroke-width="0.5" x="0.25" y="0.25"/>
+
+  <!-- Sheet border -->
+  <rect x="12" y="12" width="1176" height="656" fill="none" stroke="#c8bfb0" stroke-width="0.8"/>
+  <rect x="18" y="18" width="1164" height="644" fill="none" stroke="#e0d8cc" stroke-width="0.4"/>
+
+  <!-- Divider: plan area | info panel -->
+  <line x1="820" y1="12" x2="820" y2="668" stroke="#c8bfb0" stroke-width="0.8"/>
+
+
+  <!-- ═══════════════════════════════════════════════ PLAN AREA (left 820px) ═══ -->
+
+  <!-- Plan header -->
+  <text x="48" y="46" font-family="'Barlow Condensed', sans-serif" font-weight="300" font-size="11" fill="#b8a898" letter-spacing="4">GROUND FLOOR PLAN — 1 : 50</text>
+  <text x="772" y="46" font-family="'DM Mono', monospace" font-size="9" fill="#c8502a" letter-spacing="3" text-anchor="end">DWG. A-101</text>
+
+  <!-- ─── ROOM FLOOR ─── -->
+  <rect x="100" y="72" width="580" height="530" fill="url(#floorPattern)"/>
+
+  <!-- ─── STRUCTURAL WALLS ─── -->
+  <!-- Top wall -->
+  <rect x="88" y="60" width="604" height="18" fill="#c8bfb0" stroke="#a09080" stroke-width="0.6"/>
+  <!-- Bottom wall -->
+  <rect x="88" y="590" width="604" height="18" fill="#c8bfb0" stroke="#a09080" stroke-width="0.6"/>
+  <!-- Left wall (with glazing gap) -->
+  <rect x="88" y="60" width="18" height="160" fill="#c8bfb0" stroke="#a09080" stroke-width="0.6"/>
+  <rect x="88" y="420" width="18" height="188" fill="#c8bfb0" stroke="#a09080" stroke-width="0.6"/>
+  <!-- Right wall -->
+  <rect x="674" y="60" width="18" height="548" fill="#c8bfb0" stroke="#a09080" stroke-width="0.6"/>
+
+  <!-- ─── FLOOR-TO-CEILING GLAZING — left wall ─── -->
+  <rect x="88" y="220" width="18" height="200" fill="url(#glassPattern)" stroke="#8ab4c8" stroke-width="1"/>
+  <!-- Frame top & bottom -->
+  <line x1="88" y1="220" x2="106" y2="220" stroke="#6090a8" stroke-width="1.4"/>
+  <line x1="88" y1="320" x2="106" y2="320" stroke="#6090a8" stroke-width="0.8"/>
+  <line x1="88" y1="420" x2="106" y2="420" stroke="#6090a8" stroke-width="1.4"/>
+  <!-- Door swing arc -->
+  <path d="M106 220 Q136 270 106 320" fill="none" stroke="#6090a8" stroke-width="0.7" stroke-dasharray="4,2.5"/>
+  <line x1="106" y1="220" x2="106" y2="320" stroke="#8ab4c8" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <!-- Glazing label -->
+  <text font-family="'DM Mono', monospace" font-size="7" fill="#7a9ab0" letter-spacing="2" transform="rotate(-90) translate(-338 72)">FLOOR-TO-CEILING GLAZING</text>
+
+  <!-- ─── ENTRY DOOR — bottom wall ─── -->
+  <rect x="440" y="590" width="100" height="18" fill="#f5f1ea"/>
+  <line x1="440" y1="590" x2="440" y2="608" stroke="#a09080" stroke-width="0.6"/>
+  <line x1="540" y1="590" x2="540" y2="608" stroke="#a09080" stroke-width="0.6"/>
+  <!-- Door leaf -->
+  <line x1="440" y1="590" x2="540" y2="490" stroke="#8a7868" stroke-width="1.1"/>
+  <!-- Door arc -->
+  <path d="M440 590 Q450 525 540 490" fill="none" stroke="#a09080" stroke-width="0.7" stroke-dasharray="4,2"/>
+  <!-- Entry label -->
+  <text x="490" y="622" font-family="'DM Mono', monospace" font-size="7.5" fill="#a09080" text-anchor="middle" letter-spacing="2">ENTRY</text>
+
+  <!-- ─── TIMBER SLAT CEILING ZONE (dashed boundary) ─── -->
+  <rect x="118" y="80" width="544" height="500" fill="none" stroke="#c8a888" stroke-width="0.7" stroke-dasharray="6,3"/>
+  <!-- Slat lines at top -->
+  <g opacity="0.3">
+    <line x1="118" y1="90" x2="662" y2="90" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="99" x2="662" y2="99" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="108" x2="662" y2="108" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="117" x2="662" y2="117" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="126" x2="662" y2="126" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="135" x2="662" y2="135" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="144" x2="662" y2="144" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="153" x2="662" y2="153" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="162" x2="662" y2="162" stroke="#b89060" stroke-width="3"/>
+    <line x1="118" y1="171" x2="662" y2="171" stroke="#b89060" stroke-width="3"/>
+  </g>
+  <text x="656" y="88" font-family="'DM Mono', monospace" font-size="7" fill="#b89060" text-anchor="end" letter-spacing="2">TIMBER SLAT CEILING ABOVE</text>
+
+  <!-- ─── OPEN OAK SHELVING — right wall ─── -->
+  <rect x="618" y="100" width="56" height="320" fill="url(#shelfHatch)" stroke="#8a7868" stroke-width="1.1" filter="url(#softShadow)"/>
+  <!-- Shelf divisions -->
+  <line x1="618" y1="164" x2="674" y2="164" stroke="#8a7868" stroke-width="0.9"/>
+  <line x1="618" y1="228" x2="674" y2="228" stroke="#8a7868" stroke-width="0.9"/>
+  <line x1="618" y1="292" x2="674" y2="292" stroke="#8a7868" stroke-width="0.9"/>
+  <line x1="618" y1="356" x2="674" y2="356" stroke="#8a7868" stroke-width="0.9"/>
+  <!-- Shelf items (dots suggesting products) -->
+  <circle cx="632" cy="144" r="3" fill="#b8a898" opacity="0.6"/>
+  <circle cx="644" cy="144" r="3" fill="#b8a898" opacity="0.6"/>
+  <circle cx="656" cy="144" r="3" fill="#b8a898" opacity="0.6"/>
+  <circle cx="632" cy="208" r="3" fill="#b8a898" opacity="0.6"/>
+  <circle cx="644" cy="208" r="3" fill="#b8a898" opacity="0.6"/>
+  <circle cx="632" cy="272" r="3" fill="#b8a898" opacity="0.6"/>
+  <circle cx="650" cy="272" r="3" fill="#b8a898" opacity="0.6"/>
+  <!-- Label -->
+  <text font-family="'DM Mono', monospace" font-size="7" fill="#7a6e62" letter-spacing="2" transform="rotate(90) translate(130 -682)">OPEN OAK SHELVING</text>
+
+  <!-- ─── RECEPTION COUNTER — bottom right ─── -->
+  <rect x="550" y="510" width="118" height="68" fill="#ddd5c5" stroke="#a09080" stroke-width="1.1" filter="url(#softShadow)"/>
+  <!-- Fluted detail lines -->
+  <line x1="553" y1="514" x2="553" y2="576" stroke="#b8a898" stroke-width="0.7"/>
+  <line x1="560" y1="514" x2="560" y2="576" stroke="#b8a898" stroke-width="0.7"/>
+  <line x1="567" y1="514" x2="567" y2="576" stroke="#b8a898" stroke-width="0.7"/>
+  <line x1="574" y1="514" x2="574" y2="576" stroke="#b8a898" stroke-width="0.7"/>
+  <line x1="581" y1="514" x2="581" y2="576" stroke="#b8a898" stroke-width="0.7"/>
+  <line x1="588" y1="514" x2="588" y2="576" stroke="#b8a898" stroke-width="0.7"/>
+  <text x="625" y="548" font-family="'DM Mono', monospace" font-size="7" fill="#7a6e62" text-anchor="middle" letter-spacing="1.5">RECEPTION</text>
+  <text x="625" y="560" font-family="'DM Mono', monospace" font-size="7" fill="#7a6e62" text-anchor="middle" letter-spacing="1.5">COUNTER</text>
+
+  <!-- ─── LOUNGE CHAIR ─── -->
+  <!-- Chair seat -->
+  <rect x="220" y="340" width="100" height="90" rx="22" fill="#e8e0d2" stroke="#a09080" stroke-width="1.1" filter="url(#softShadow)"/>
+  <!-- Chair back -->
+  <rect x="218" y="316" width="104" height="34" rx="16" fill="#ddd5c5" stroke="#a09080" stroke-width="1.1"/>
+  <!-- Armrests subtle suggestion -->
+  <rect x="216" y="340" width="12" height="55" rx="6" fill="#ddd5c5" stroke="#a09080" stroke-width="0.7" opacity="0.7"/>
+  <rect x="312" y="340" width="12" height="55" rx="6" fill="#ddd5c5" stroke="#a09080" stroke-width="0.7" opacity="0.7"/>
+  <!-- Ottoman -->
+  <rect x="232" y="446" width="76" height="64" rx="16" fill="#e8e0d2" stroke="#a09080" stroke-width="1.1" filter="url(#softShadow)"/>
+  <!-- Labels -->
+  <text x="270" y="392" font-family="'DM Mono', monospace" font-size="7.5" fill="#7a6e62" text-anchor="middle" letter-spacing="1.5">LOUNGE</text>
+  <text x="270" y="403" font-family="'DM Mono', monospace" font-size="7.5" fill="#7a6e62" text-anchor="middle" letter-spacing="1.5">CHAIR</text>
+  <text x="270" y="480" font-family="'DM Mono', monospace" font-size="7.5" fill="#7a6e62" text-anchor="middle" letter-spacing="1.5">OTTOMAN</text>
+
+  <!-- ─── LARGE FLOOR PLANT — left corner ─── -->
+  <!-- Foliage -->
+  <circle cx="148" cy="510" r="36" fill="#8aaa70" opacity="0.5" stroke="#6a8a50" stroke-width="0.9"/>
+  <circle cx="148" cy="510" r="22" fill="#5a8a48" opacity="0.55"/>
+  <circle cx="136" cy="496" r="14" fill="#6a9a50" opacity="0.4"/>
+  <circle cx="162" cy="498" r="12" fill="#6a9a50" opacity="0.4"/>
+  <!-- Planter pot -->
+  <ellipse cx="148" cy="536" rx="18" ry="9" fill="#b89060" opacity="0.75" stroke="#9a7848" stroke-width="0.9"/>
+  <rect x="130" y="524" width="36" height="12" fill="#b89060" opacity="0.6" stroke="#9a7848" stroke-width="0.8"/>
+  <text x="148" y="558" font-family="'DM Mono', monospace" font-size="7" fill="#6a7a5a" text-anchor="middle" letter-spacing="1.5">TROPICAL</text>
+  <text x="148" y="569" font-family="'DM Mono', monospace" font-size="7" fill="#6a7a5a" text-anchor="middle" letter-spacing="1.5">PLANT</text>
+
+  <!-- ─── SMALLER PLANT — centre-right ─── -->
+  <circle cx="460" cy="545" r="26" fill="#8aaa70" opacity="0.45" stroke="#6a8a50" stroke-width="0.8"/>
+  <circle cx="460" cy="545" r="15" fill="#5a8a48" opacity="0.5"/>
+  <ellipse cx="460" cy="562" rx="14" ry="7" fill="#b89060" opacity="0.7" stroke="#9a7848" stroke-width="0.8"/>
+  <text x="460" y="580" font-family="'DM Mono', monospace" font-size="7" fill="#6a7a5a" text-anchor="middle" letter-spacing="1.5">PLANT</text>
+
+  <!-- ─── ARTWORK — centred on north wall ─── -->
+  <rect x="320" y="64" width="130" height="96" fill="#f0ebe0" stroke="#c8502a" stroke-width="1.4"/>
+  <!-- Abstract shapes mirroring image artwork -->
+  <path d="M336 76 A28 28 0 0 1 392 76" fill="#c8502a" opacity="0.72"/>
+  <path d="M325 108 A20 20 0 0 1 365 108 L365 124 L325 124 Z" fill="#3d6b45" opacity="0.72" rx="10"/>
+  <ellipse cx="370" cy="118" rx="22" ry="14" fill="#3d6b45" opacity="0.65"/>
+  <rect x="356" y="140" width="66" height="11" fill="#d4820a" opacity="0.78" rx="2"/>
+  <!-- Artwork frame shadow -->
+  <rect x="320" y="64" width="130" height="96" fill="none" stroke="#b84018" stroke-width="0.5" opacity="0.4"/>
+  <text x="385" y="170" font-family="'DM Mono', monospace" font-size="7" fill="#c8502a" text-anchor="middle" letter-spacing="2">ARTWORK — FOCAL WALL</text>
+
+  <!-- ─── ROOM LABEL ─── -->
+  <text x="380" y="272" font-family="'Cormorant Garamond', serif" font-style="italic" font-weight="300" font-size="18" fill="#8a7868" text-anchor="middle" opacity="0.65">Wellness Lounge</text>
+  <text x="380" y="294" font-family="'DM Mono', monospace" font-size="8.5" fill="#b8a898" text-anchor="middle" letter-spacing="4">AREA: 52.7 m²</text>
+
+  <!-- ─── DIMENSION LINES ─── -->
+  <!-- Width dimension — below room -->
+  <line x1="88" y1="636" x2="692" y2="636" stroke="#a09080" stroke-width="0.8"/>
+  <line x1="88" y1="630" x2="88" y2="642" stroke="#a09080" stroke-width="0.8"/>
+  <line x1="692" y1="630" x2="692" y2="642" stroke="#a09080" stroke-width="0.8"/>
+  <!-- tick from wall to dim line -->
+  <line x1="88" y1="608" x2="88" y2="636" stroke="#a09080" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <line x1="692" y1="608" x2="692" y2="636" stroke="#a09080" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="390" y="651" font-family="'DM Mono', monospace" font-size="8.5" fill="#a09080" text-anchor="middle" letter-spacing="3">8,500</text>
+
+  <!-- Height dimension — left of room -->
+  <line x1="44" y1="78" x2="44" y2="600" stroke="#a09080" stroke-width="0.8"/>
+  <line x1="38" y1="78" x2="50" y2="78" stroke="#a09080" stroke-width="0.8"/>
+  <line x1="38" y1="600" x2="50" y2="600" stroke="#a09080" stroke-width="0.8"/>
+  <line x1="88" y1="78" x2="44" y2="78" stroke="#a09080" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <line x1="88" y1="600" x2="44" y2="600" stroke="#a09080" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text font-family="'DM Mono', monospace" font-size="8.5" fill="#a09080" text-anchor="middle" letter-spacing="3" transform="rotate(-90) translate(-339 34)">6,200</text>
+
+  <!-- Ceiling height callout -->
+  <line x1="510" y1="78" x2="510" y2="60" stroke="#c8a888" stroke-width="0.7" stroke-dasharray="3,2"/>
+  <line x1="510" y1="60" x2="640" y2="60" stroke="#c8a888" stroke-width="0.7"/>
+  <text x="645" y="63" font-family="'DM Mono', monospace" font-size="7" fill="#c8a888" letter-spacing="1.5">FFL TO CEILING: 3,200</text>
+
+  <!-- ─── NORTH ARROW ─── -->
+  <g transform="translate(754, 100)">
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#a09080" stroke-width="0.9"/>
+    <circle cx="0" cy="0" r="2" fill="#2a2218"/>
+    <polygon points="0,-15 5,8 0,3 -5,8" fill="#2a2218"/>
+    <polygon points="0,15 5,-8 0,-3 -5,-8" fill="#e0d8cc" stroke="#a09080" stroke-width="0.4"/>
+    <text x="0" y="32" font-family="'DM Mono', monospace" font-size="9" fill="#7a6e62" text-anchor="middle" letter-spacing="2" font-weight="400">N</text>
+  </g>
+
+  <!-- ─── SCALE BAR ─── -->
+  <g transform="translate(700, 580)">
+    <text x="0" y="-6" font-family="'DM Mono', monospace" font-size="7.5" fill="#a09080" letter-spacing="2">SCALE 1:50</text>
+    <rect x="0" y="0" width="28" height="7" fill="#7a6e62"/>
+    <rect x="28" y="0" width="28" height="7" fill="#f5f1ea" stroke="#7a6e62" stroke-width="0.7"/>
+    <rect x="56" y="0" width="28" height="7" fill="#7a6e62"/>
+    <rect x="84" y="0" width="28" height="7" fill="#f5f1ea" stroke="#7a6e62" stroke-width="0.7"/>
+    <line x1="0" y1="0" x2="0" y2="12" stroke="#7a6e62" stroke-width="0.8"/>
+    <line x1="56" y1="0" x2="56" y2="12" stroke="#7a6e62" stroke-width="0.8"/>
+    <line x1="112" y1="0" x2="112" y2="12" stroke="#7a6e62" stroke-width="0.8"/>
+    <text x="0" y="20" font-family="'DM Mono', monospace" font-size="7" fill="#a09080" text-anchor="middle">0</text>
+    <text x="56" y="20" font-family="'DM Mono', monospace" font-size="7" fill="#a09080" text-anchor="middle">2m</text>
+    <text x="112" y="20" font-family="'DM Mono', monospace" font-size="7" fill="#a09080" text-anchor="middle">4m</text>
+  </g>
+
+
+  <!-- ═══════════════════════════════════════════════ INFO PANEL (right 380px) ═══ -->
+
+  <!-- Studio wordmark -->
+  <text x="848" y="60" font-family="'Barlow Condensed', sans-serif" font-weight="400" font-size="22" fill="#2a2218" letter-spacing="6">ARQON</text>
+
+  <!-- Project name -->
+  <text x="848" y="94" font-family="'Cormorant Garamond', serif" font-style="italic" font-weight="300" font-size="30" fill="#2a2218">Amber Canopy</text>
+
+  <!-- Drawing type -->
+  <text x="848" y="116" font-family="'DM Mono', monospace" font-size="9" fill="#c8502a" letter-spacing="3">FLOOR PLAN — GROUND LEVEL</text>
+
+  <!-- Divider -->
+  <line x1="848" y1="128" x2="1172" y2="128" stroke="#c8bfb0" stroke-width="0.8"/>
+
+  <!-- PROJECT DETAILS -->
+  <text x="848" y="150" font-family="'DM Mono', monospace" font-size="8" fill="#b8a898" letter-spacing="3">PROJECT DETAILS</text>
+
+  <text x="848" y="172" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Type</tspan>
+    <tspan dx="8" font-weight="300">Wellness Lounge / Reception</tspan>
+  </text>
+  <text x="848" y="190" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Area</tspan>
+    <tspan dx="10">52.7 m²  (567 sq ft)</tspan>
+  </text>
+  <text x="848" y="208" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Ceiling Ht.</tspan>
+    <tspan dx="4">3,200 mm</tspan>
+  </text>
+  <text x="848" y="226" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Orientation</tspan>
+    <tspan dx="4">North-facing entry</tspan>
+  </text>
+  <text x="848" y="244" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Status</tspan>
+    <tspan dx="18">Concept Design</tspan>
+  </text>
+
+  <!-- Divider -->
+  <line x1="848" y1="260" x2="1172" y2="260" stroke="#e0d8cc" stroke-width="0.6"/>
+
+  <!-- KEY MATERIALS -->
+  <text x="848" y="280" font-family="'DM Mono', monospace" font-size="8" fill="#b8a898" letter-spacing="3">KEY MATERIALS</text>
+
+  <text x="848" y="300" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Floor</tspan>
+    <tspan dx="18">Travertine tile, honed</tspan>
+  </text>
+  <text x="848" y="318" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Ceiling</tspan>
+    <tspan dx="12">Slatted oak, oiled</tspan>
+  </text>
+  <text x="848" y="336" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Walls</tspan>
+    <tspan dx="16">Lime plaster, warm white</tspan>
+  </text>
+  <text x="848" y="354" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Joinery</tspan>
+    <tspan dx="12">White oak, natural grain</tspan>
+  </text>
+  <text x="848" y="372" font-family="'DM Mono', monospace" font-size="9.5" fill="#5a4e42">
+    <tspan font-weight="400" fill="#2a2218">Soft</tspan>
+    <tspan dx="20">Bouclé, natural linen</tspan>
+  </text>
+
+  <!-- Divider -->
+  <line x1="848" y1="390" x2="1172" y2="390" stroke="#e0d8cc" stroke-width="0.6"/>
+
+  <!-- LEGEND -->
+  <text x="848" y="410" font-family="'DM Mono', monospace" font-size="8" fill="#b8a898" letter-spacing="3">LEGEND</text>
+
+  <!-- Legend items — col 1 -->
+  <rect x="848" y="422" width="14" height="14" fill="#c8bfb0" stroke="#a09080" stroke-width="0.6"/>
+  <text x="868" y="433" font-family="'DM Mono', monospace" font-size="8.5" fill="#7a6e62">Structural wall</text>
+
+  <rect x="848" y="444" width="14" height="14" fill="rgba(200,230,240,0.35)" stroke="#8ab4c8" stroke-width="0.8"/>
+  <text x="868" y="455" font-family="'DM Mono', monospace" font-size="8.5" fill="#7a6e62">Full-height glazing</text>
+
+  <rect x="848" y="466" width="14" height="14" fill="#e8e0d2" stroke="#a09080" stroke-width="0.6"/>
+  <text x="868" y="477" font-family="'DM Mono', monospace" font-size="8.5" fill="#7a6e62">Lounge seating</text>
+
+  <!-- Legend items — col 2 -->
+  <rect x="1010" y="422" width="14" height="14" fill="#f0ebe0" stroke="#a09080" stroke-width="0.6">
+    <animate attributeName="opacity" dur="0s" values="1"/>
+  </rect>
+  <!-- hatch swatch manually drawn -->
+  <line x1="1010" y1="436" x2="1024" y2="422" stroke="#b8a898" stroke-width="0.6"/>
+  <line x1="1014" y1="436" x2="1024" y2="426" stroke="#b8a898" stroke-width="0.6"/>
+  <line x1="1018" y1="436" x2="1024" y2="430" stroke="#b8a898" stroke-width="0.6"/>
+  <rect x="1010" y="422" width="14" height="14" fill="none" stroke="#a09080" stroke-width="0.6"/>
+  <text x="1030" y="433" font-family="'DM Mono', monospace" font-size="8.5" fill="#7a6e62">Open shelving</text>
+
+  <rect x="1010" y="444" width="14" height="14" fill="#8aaa70" opacity="0.5" stroke="#6a8a50" stroke-width="0.7"/>
+  <text x="1030" y="455" font-family="'DM Mono', monospace" font-size="8.5" fill="#7a6e62">Planting</text>
+
+  <rect x="1010" y="466" width="14" height="14" fill="#ddd5c5" stroke="#a09080" stroke-width="0.6"/>
+  <text x="1030" y="477" font-family="'DM Mono', monospace" font-size="8.5" fill="#7a6e62">Reception counter</text>
+
+  <!-- Divider -->
+  <line x1="848" y1="496" x2="1172" y2="496" stroke="#e0d8cc" stroke-width="0.6"/>
+
+  <!-- SCALE BAR - info panel -->
+  <text x="848" y="516" font-family="'DM Mono', monospace" font-size="8" fill="#b8a898" letter-spacing="3">SCALE 1 : 50</text>
+  <rect x="848" y="524" width="30" height="7" fill="#7a6e62"/>
+  <rect x="878" y="524" width="30" height="7" fill="none" stroke="#7a6e62" stroke-width="0.7"/>
+  <rect x="908" y="524" width="30" height="7" fill="#7a6e62"/>
+  <rect x="938" y="524" width="30" height="7" fill="none" stroke="#7a6e62" stroke-width="0.7"/>
+  <line x1="848" y1="522" x2="848" y2="534" stroke="#7a6e62" stroke-width="0.8"/>
+  <line x1="908" y1="522" x2="908" y2="534" stroke="#7a6e62" stroke-width="0.8"/>
+  <line x1="968" y1="522" x2="968" y2="534" stroke="#7a6e62" stroke-width="0.8"/>
+  <text x="848" y="546" font-family="'DM Mono', monospace" font-size="7.5" fill="#a09080">0</text>
+  <text x="904" y="546" font-family="'DM Mono', monospace" font-size="7.5" fill="#a09080" text-anchor="middle">2m</text>
+  <text x="968" y="546" font-family="'DM Mono', monospace" font-size="7.5" fill="#a09080" text-anchor="middle">4m</text>
+
+  <!-- Title block bottom -->
+  <line x1="848" y1="610" x2="1172" y2="610" stroke="#c8bfb0" stroke-width="0.8"/>
+
+  <text x="848" y="628" font-family="'DM Mono', monospace" font-size="8" fill="#b8a898" letter-spacing="1">Drawing No.</text>
+  <text x="848" y="642" font-family="'DM Mono', monospace" font-size="9" fill="#5a4e42" letter-spacing="1">A-101</text>
+
+  <text x="980" y="628" font-family="'DM Mono', monospace" font-size="8" fill="#b8a898" letter-spacing="1">Revision</text>
+  <text x="980" y="642" font-family="'DM Mono', monospace" font-size="9" fill="#5a4e42" letter-spacing="1">01</text>
+
+  <text x="1080" y="628" font-family="'DM Mono', monospace" font-size="8" fill="#b8a898" letter-spacing="1">Date</text>
+  <text x="1080" y="642" font-family="'DM Mono', monospace" font-size="9" fill="#5a4e42" letter-spacing="1">Feb 2025</text>
+
+</svg>

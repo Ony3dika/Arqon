@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="680" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="whiteFloor" patternUnits="userSpaceOnUse" width="32" height="32">
+      <rect width="32" height="32" fill="#f0f4f8"/>
+      <rect width="32" height="32" fill="none" stroke="#e2e8f0" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="terraceFloor" patternUnits="userSpaceOnUse" width="20" height="20">
+      <rect width="20" height="20" fill="#e8ecf2"/>
+      <rect x="0" y="0" width="10" height="10" fill="#e0e6ee"/>
+      <rect x="10" y="10" width="10" height="10" fill="#e0e6ee"/>
+    </pattern>
+    <pattern id="glassBlue" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="rgba(180,210,235,0.3)"/>
+      <line x1="0" y1="0" x2="12" y2="12" stroke="rgba(150,190,220,0.4)" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background — sky blue tint, very light -->
+  <rect width="1200" height="680" fill="#eef4fa"/>
+  <rect x="12" y="12" width="1176" height="656" fill="none" stroke="#c0cedd" stroke-width="0.8"/>
+  <rect x="18" y="18" width="1164" height="644" fill="none" stroke="#d8e4f0" stroke-width="0.4"/>
+  <line x1="820" y1="12" x2="820" y2="668" stroke="#c0cedd" stroke-width="0.8"/>
+
+  <!-- Header -->
+  <text x="48" y="46" font-family="'Trebuchet MS', sans-serif" font-size="10" fill="#7a92a8" letter-spacing="4">FIRST FLOOR PLAN — 1 : 50</text>
+  <text x="772" y="46" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#3a78b0" text-anchor="end" letter-spacing="3">DWG. A-301</text>
+
+  <!-- ── MAIN FLOOR SLAB ── -->
+  <rect x="88" y="80" width="620" height="480" fill="url(#whiteFloor)"/>
+
+  <!-- WALLS -->
+  <rect x="76" y="68" width="644" height="20" fill="white" stroke="#9ab4c8" stroke-width="1.2"/>
+  <rect x="76" y="540" width="644" height="20" fill="white" stroke="#9ab4c8" stroke-width="1.2"/>
+  <rect x="76" y="68" width="20" height="492" fill="white" stroke="#9ab4c8" stroke-width="1.2"/>
+  <rect x="700" y="68" width="20" height="492" fill="white" stroke="#9ab4c8" stroke-width="1.2"/>
+
+  <!-- CANTILEVERED OVERHANG indicator — dashed outline extending beyond -->
+  <rect x="40" y="300" width="36" height="180" fill="none" stroke="#3a78b0" stroke-width="0.8" stroke-dasharray="6,3"/>
+  <text x="58" y="400" font-family="'Trebuchet MS', sans-serif" font-size="7" fill="#3a78b0" text-anchor="middle" transform="rotate(-90 58 400)" letter-spacing="2">CANTILEVER</text>
+
+  <!-- UPPER TERRACE zone (right side) -->
+  <rect x="520" y="88" width="180" height="220" fill="url(#terraceFloor)" stroke="#9ab4c8" stroke-width="0.8" stroke-dasharray="4,2"/>
+  <text x="610" y="200" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#7a92a8" text-anchor="middle" letter-spacing="2">TERRACE</text>
+  <text x="610" y="215" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#9ab4c8" text-anchor="middle">28.4 m²</text>
+  <!-- Tree on terrace -->
+  <circle cx="610" cy="150" r="22" fill="#b8d4a8" opacity="0.6" stroke="#90b888" stroke-width="0.8"/>
+  <circle cx="610" cy="150" r="12" fill="#98c488" opacity="0.7"/>
+  <text x="610" y="248" font-family="'Trebuchet MS', sans-serif" font-size="7" fill="#7a92a8" text-anchor="middle" letter-spacing="1">PLANTED TERRACE</text>
+
+  <!-- MASTER SUITE -->
+  <rect x="96" y="88" width="210" height="200" fill="none" stroke="#c0cedd" stroke-width="0.6"/>
+  <!-- Bed -->
+  <rect x="140" y="100" width="120" height="90" rx="4" fill="#e8f0f8" stroke="#9ab4c8" stroke-width="0.9"/>
+  <rect x="140" y="100" width="120" height="22" rx="4" fill="#d8e8f4" stroke="#9ab4c8" stroke-width="0.7"/>
+  <!-- Bedside tables -->
+  <rect x="120" y="108" width="20" height="20" rx="3" fill="#e8f0f8" stroke="#9ab4c8" stroke-width="0.6"/>
+  <rect x="260" y="108" width="20" height="20" rx="3" fill="#e8f0f8" stroke="#9ab4c8" stroke-width="0.6"/>
+  <text x="200" y="214" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#7a92a8" text-anchor="middle" letter-spacing="2">MASTER</text>
+  <text x="200" y="228" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#9ab4c8" text-anchor="middle">SUITE</text>
+
+  <!-- ENSUITE -->
+  <rect x="96" y="288" width="140" height="110" fill="#e4eef8" stroke="#c0cedd" stroke-width="0.6"/>
+  <!-- Bath -->
+  <rect x="106" y="298" width="80" height="50" rx="16" fill="white" stroke="#9ab4c8" stroke-width="0.8"/>
+  <!-- Basin -->
+  <ellipse cx="216" cy="323" rx="16" ry="12" fill="white" stroke="#9ab4c8" stroke-width="0.7"/>
+  <text x="166" y="414" font-family="'Trebuchet MS', sans-serif" font-size="7.5" fill="#7a92a8" text-anchor="middle" letter-spacing="1">EN-SUITE</text>
+
+  <!-- BEDROOM 2 -->
+  <rect x="250" y="88" width="180" height="190" fill="none" stroke="#c0cedd" stroke-width="0.6"/>
+  <rect x="290" y="100" width="100" height="80" rx="4" fill="#e8f0f8" stroke="#9ab4c8" stroke-width="0.8"/>
+  <rect x="290" y="100" width="100" height="20" rx="4" fill="#d8e8f4" stroke="#9ab4c8" stroke-width="0.6"/>
+  <text x="340" y="200" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#7a92a8" text-anchor="middle" letter-spacing="2">BED 2</text>
+  <text x="340" y="214" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#9ab4c8" text-anchor="middle">18.6 m²</text>
+
+  <!-- HALLWAY -->
+  <rect x="96" y="408" width="424" height="80" fill="url(#whiteFloor)" stroke="#c0cedd" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="308" y="452" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#9ab4c8" text-anchor="middle" letter-spacing="2">UPPER HALL</text>
+
+  <!-- STAIRCASE — going down -->
+  <rect x="440" y="300" width="80" height="180" fill="#dce8f4" stroke="#3a78b0" stroke-width="1"/>
+  <line x1="440" y1="320" x2="520" y2="320" stroke="#9ab4c8" stroke-width="0.9"/>
+  <line x1="440" y1="340" x2="520" y2="340" stroke="#9ab4c8" stroke-width="0.9"/>
+  <line x1="440" y1="360" x2="520" y2="360" stroke="#9ab4c8" stroke-width="0.9"/>
+  <line x1="440" y1="380" x2="520" y2="380" stroke="#9ab4c8" stroke-width="0.9"/>
+  <line x1="440" y1="400" x2="520" y2="400" stroke="#9ab4c8" stroke-width="0.9"/>
+  <line x1="440" y1="420" x2="520" y2="420" stroke="#9ab4c8" stroke-width="0.9"/>
+  <line x1="440" y1="440" x2="520" y2="440" stroke="#9ab4c8" stroke-width="0.9"/>
+  <line x1="480" y1="305" x2="480" y2="475" stroke="#3a78b0" stroke-width="0.8"/>
+  <polygon points="480,480 474,465 486,465" fill="#3a78b0"/>
+  <text x="480" y="496" font-family="'Trebuchet MS', sans-serif" font-size="7" fill="#3a78b0" text-anchor="middle" letter-spacing="1">DN</text>
+
+  <!-- FULL-HEIGHT GLAZING — front face -->
+  <rect x="96" y="540" width="420" height="20" fill="url(#glassBlue)" stroke="#5a9ac8" stroke-width="1.2"/>
+  <line x1="180" y1="540" x2="180" y2="560" stroke="#5a9ac8" stroke-width="0.7"/>
+  <line x1="270" y1="540" x2="270" y2="560" stroke="#5a9ac8" stroke-width="0.7"/>
+  <line x1="360" y1="540" x2="360" y2="560" stroke="#5a9ac8" stroke-width="0.7"/>
+  <text x="308" y="574" font-family="'Trebuchet MS', sans-serif" font-size="7" fill="#5a9ac8" text-anchor="middle" letter-spacing="2">FULL-HEIGHT GLAZING</text>
+
+  <!-- DIMENSION LINES -->
+  <line x1="76" y1="648" x2="720" y2="648" stroke="#9ab4c8" stroke-width="0.7"/>
+  <line x1="76" y1="642" x2="76" y2="654" stroke="#9ab4c8" stroke-width="0.7"/>
+  <line x1="720" y1="642" x2="720" y2="654" stroke="#9ab4c8" stroke-width="0.7"/>
+  <line x1="76" y1="560" x2="76" y2="648" stroke="#9ab4c8" stroke-width="0.4" stroke-dasharray="3,2"/>
+  <line x1="720" y1="560" x2="720" y2="648" stroke="#9ab4c8" stroke-width="0.4" stroke-dasharray="3,2"/>
+  <text x="398" y="664" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#7a92a8" text-anchor="middle" letter-spacing="3">9,800</text>
+
+  <line x1="36" y1="68" x2="36" y2="560" stroke="#9ab4c8" stroke-width="0.7"/>
+  <line x1="30" y1="68" x2="42" y2="68" stroke="#9ab4c8" stroke-width="0.7"/>
+  <line x1="30" y1="560" x2="42" y2="560" stroke="#9ab4c8" stroke-width="0.7"/>
+  <text font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#7a92a8" text-anchor="middle" letter-spacing="3" transform="rotate(-90) translate(-314 26)">7,400</text>
+
+  <!-- NORTH ARROW -->
+  <g transform="translate(760, 108)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#9ab4c8" stroke-width="0.8"/>
+    <circle cx="0" cy="0" r="2" fill="#3a78b0"/>
+    <polygon points="0,-14 4,7 0,3 -4,7" fill="#2a2a3a"/>
+    <polygon points="0,14 4,-7 0,-3 -4,-7" fill="#e0e8f4"/>
+    <text x="0" y="30" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#7a92a8" text-anchor="middle" letter-spacing="2">N</text>
+  </g>
+
+  <!-- ═══ INFO PANEL ═══ -->
+  <text x="848" y="60" font-family="'Trebuchet MS', sans-serif" font-weight="bold" font-size="20" fill="#1a3a5a" letter-spacing="6">ARQON</text>
+  <text x="848" y="90" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#1a2a40">Horizon Stack</text>
+  <text x="848" y="112" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#3a78b0" letter-spacing="3">FIRST FLOOR — CANTILEVERED VOLUME</text>
+  <line x1="848" y1="124" x2="1172" y2="124" stroke="#c0cedd" stroke-width="0.8"/>
+
+  <text x="848" y="146" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#8aaccb" letter-spacing="3">PROJECT DETAILS</text>
+  <text x="848" y="166" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan font-weight="bold" fill="#1a3a5a">Type</tspan><tspan dx="14">Modernist Private Villa</tspan></text>
+  <text x="848" y="184" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan font-weight="bold" fill="#1a3a5a">Area</tspan><tspan dx="14">142.6 m²  (1,535 sq ft)</tspan></text>
+  <text x="848" y="202" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan font-weight="bold" fill="#1a3a5a">Ceiling</tspan><tspan dx="8">2,800 mm</tspan></text>
+  <text x="848" y="220" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan font-weight="bold" fill="#1a3a5a">Storeys</tspan><tspan dx="8">3 levels + roof deck</tspan></text>
+
+  <line x1="848" y1="236" x2="1172" y2="236" stroke="#d8e4f0" stroke-width="0.6"/>
+  <text x="848" y="256" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#8aaccb" letter-spacing="3">KEY MATERIALS</text>
+  <text x="848" y="274" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan fill="#1a3a5a" font-weight="bold">Walls</tspan><tspan dx="12">White render, smooth finish</tspan></text>
+  <text x="848" y="292" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan fill="#1a3a5a" font-weight="bold">Glazing</tspan><tspan dx="6">Full-height, slim black frame</tspan></text>
+  <text x="848" y="310" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan fill="#1a3a5a" font-weight="bold">Floor</tspan><tspan dx="12">Porcelain tile, large format</tspan></text>
+  <text x="848" y="328" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan fill="#1a3a5a" font-weight="bold">Stairs</tspan><tspan dx="10">Concrete, open riser</tspan></text>
+  <text x="848" y="346" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98"><tspan fill="#1a3a5a" font-weight="bold">Terrace</tspan><tspan dx="6">Terrazzo paving + planting</tspan></text>
+
+  <line x1="848" y1="362" x2="1172" y2="362" stroke="#d8e4f0" stroke-width="0.6"/>
+  <text x="848" y="382" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#8aaccb" letter-spacing="3">LEGEND</text>
+  <rect x="848" y="394" width="14" height="14" fill="white" stroke="#9ab4c8" stroke-width="1"/>
+  <text x="868" y="405" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#5a7a98">Structural wall (render)</text>
+  <rect x="848" y="416" width="14" height="14" fill="url(#glassBlue)" stroke="#5a9ac8" stroke-width="0.8"/>
+  <text x="868" y="427" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#5a7a98">Full-height glazing</text>
+  <rect x="848" y="438" width="14" height="14" fill="url(#terraceFloor)" stroke="#9ab4c8" stroke-width="0.6" stroke-dasharray="3,2"/>
+  <text x="868" y="449" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#5a7a98">Terrace / external deck</text>
+  <rect x="848" y="460" width="14" height="14" fill="#dce8f4" stroke="#3a78b0" stroke-width="0.9"/>
+  <text x="868" y="471" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#5a7a98">Staircase (going down)</text>
+  <rect x="848" y="482" width="14" height="14" fill="#b8d4a8" opacity="0.6" stroke="#90b888" stroke-width="0.7"/>
+  <text x="868" y="493" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#5a7a98">Planted / landscaping</text>
+
+  <!-- Scale bar -->
+  <line x1="848" y1="520" x2="1172" y2="520" stroke="#d8e4f0" stroke-width="0.6"/>
+  <text x="848" y="540" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#8aaccb" letter-spacing="3">SCALE 1 : 50</text>
+  <rect x="848" y="548" width="30" height="7" fill="#5a7a98"/>
+  <rect x="878" y="548" width="30" height="7" fill="none" stroke="#5a7a98" stroke-width="0.7"/>
+  <rect x="908" y="548" width="30" height="7" fill="#5a7a98"/>
+  <rect x="938" y="548" width="30" height="7" fill="none" stroke="#5a7a98" stroke-width="0.7"/>
+  <line x1="848" y1="546" x2="848" y2="558" stroke="#5a7a98" stroke-width="0.8"/>
+  <line x1="908" y1="546" x2="908" y2="558" stroke="#5a7a98" stroke-width="0.8"/>
+  <line x1="968" y1="546" x2="968" y2="558" stroke="#5a7a98" stroke-width="0.8"/>
+  <text x="848" y="570" font-family="'Trebuchet MS', sans-serif" font-size="7" fill="#7a92a8">0</text>
+  <text x="905" y="570" font-family="'Trebuchet MS', sans-serif" font-size="7" fill="#7a92a8" text-anchor="middle">2m</text>
+  <text x="968" y="570" font-family="'Trebuchet MS', sans-serif" font-size="7" fill="#7a92a8" text-anchor="middle">4m</text>
+
+  <line x1="848" y1="608" x2="1172" y2="608" stroke="#c0cedd" stroke-width="0.8"/>
+  <text x="848" y="626" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#8aaccb" letter-spacing="1">Drawing No.</text>
+  <text x="848" y="642" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98">A-301</text>
+  <text x="980" y="626" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#8aaccb" letter-spacing="1">Rev.</text>
+  <text x="980" y="642" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98">01</text>
+  <text x="1080" y="626" font-family="'Trebuchet MS', sans-serif" font-size="8" fill="#8aaccb" letter-spacing="1">Date</text>
+  <text x="1080" y="642" font-family="'Trebuchet MS', sans-serif" font-size="9" fill="#5a7a98">Feb 2025</text>
+</svg>
