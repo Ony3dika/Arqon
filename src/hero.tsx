@@ -14,6 +14,7 @@ const images = [
 const Hero = () => {
   const bgRef = useRef<HTMLDivElement>(null);
   const layersRef = useRef<(HTMLDivElement | null)[]>([]);
+  const lineRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     // Scroll-driven zoom
@@ -40,14 +41,30 @@ const Hero = () => {
 
     const tl = gsap.timeline({ repeat: -1 });
 
+    // Set line initial state
+    if (lineRef.current) {
+      gsap.set(lineRef.current, { width: "0%" });
+    }
+
     layers.forEach((_, i) => {
       const next = (i + 1) % layers.length;
-      // Hold the current image for 4 seconds, then fade to the next over 1 second
-      tl.to(
-        layers[next],
-        { opacity: 1, duration: 1, ease: "power1.inOut" },
-        `+=${4}`,
-      ).to(layers[i], { opacity: 0, duration: 1, ease: "power1.inOut" }, "<");
+
+      // Animate line width from 0% to 100% during the 4s hold
+      if (lineRef.current) {
+        // Grow width from left over 5s
+        tl.fromTo(
+          lineRef.current,
+          { width: "0%", xPercent: 0, opacity: 1 },
+          { width: "100%", xPercent: 100, duration: 4, ease: "none" },
+        );
+      }
+
+      // Then crossfade to next image over 1s
+      tl.to(layers[next], { opacity: 1, duration: 1, ease: "power1.inOut" }).to(
+        layers[i],
+        { opacity: 0, duration: 1, ease: "power1.inOut" },
+        "<",
+      );
     });
 
     return () => {
@@ -87,7 +104,14 @@ const Hero = () => {
         </section>
 
         {/* Soul */}
-        <div className="grid grid-cols-3 gap-5 gap-x-10 border-t border-white/40 px-1 pt-10 text-3xl lg:grid-cols-5 lg:px-3 lg:text-8xl">
+        <div className="relative grid grid-cols-3 gap-5 gap-x-10 px-1 text-3xl lg:grid-cols-5 lg:px-3 lg:text-8xl">
+          <div
+            ref={lineRef}
+            className="absolute top-0 left-0 h-px bg-white"
+            style={{ width: 0 }}
+          />
+          <div className="absolute top-0 left-0 h-px w-screen bg-white/40" />
+
           <span>Where</span>
           <span className="col-start-1 lg:col-start-3 lg:col-end-5">
             Structure

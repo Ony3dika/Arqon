@@ -1,5 +1,7 @@
 import { useState, useRef } from "react";
 import gsap from "gsap";
+import { CiMenuFries } from "react-icons/ci";
+import { TfiClose } from "react-icons/tfi";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -49,7 +51,7 @@ const Navbar = () => {
         <h1 className="major-mono font-black">Arqon</h1>
 
         <button onClick={() => setIsOpen(!isOpen)} className="cursor-pointer">
-          {isOpen ? "Close" : "Menu"}
+          {isOpen ? <TfiClose className="hover:rotate-90 transition-all duration-200 ease-out delay-100" /> : <CiMenuFries size={20} />}
         </button>
       </div>
 
