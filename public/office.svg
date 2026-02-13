@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="680" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="timberFloor" patternUnits="userSpaceOnUse" width="8" height="60">
+      <rect width="8" height="60" fill="#e8d8b8"/>
+      <rect width="7" height="60" fill="#dfd0aa"/>
+      <line x1="0" y1="0" x2="0" y2="60" stroke="#c8b890" stroke-width="0.4"/>
+      <line x1="7" y1="0" x2="7" y2="60" stroke="#c8b890" stroke-width="0.3"/>
+    </pattern>
+    <pattern id="rugPattern" patternUnits="userSpaceOnUse" width="14" height="14">
+      <rect width="14" height="14" fill="#8ab0d0"/>
+      <rect x="2" y="2" width="10" height="10" fill="#7aa0c0" opacity="0.5"/>
+      <line x1="0" y1="7" x2="14" y2="7" stroke="#6090b0" stroke-width="0.5"/>
+      <line x1="7" y1="0" x2="7" y2="14" stroke="#6090b0" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="glassWindow" patternUnits="userSpaceOnUse" width="10" height="10">
+      <rect width="10" height="10" fill="rgba(200,225,245,0.4)"/>
+      <line x1="0" y1="0" x2="10" y2="10" stroke="rgba(150,190,225,0.3)" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="ceilGrid" patternUnits="userSpaceOnUse" width="40" height="40">
+      <rect width="40" height="40" fill="#f0f4f8"/>
+      <rect width="40" height="40" fill="none" stroke="#e0e8f0" stroke-width="0.5"/>
+    </pattern>
+    <filter id="softDrop">
+      <feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#9ab0c8" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background — clean white-blue industrial -->
+  <rect width="1200" height="680" fill="#f2f6fa"/>
+  <rect x="12" y="12" width="1176" height="656" fill="none" stroke="#b8cce0" stroke-width="0.8"/>
+  <rect x="18" y="18" width="1164" height="644" fill="none" stroke="#d0e0f0" stroke-width="0.4"/>
+  <line x1="820" y1="12" x2="820" y2="668" stroke="#b8cce0" stroke-width="0.8"/>
+
+  <!-- Header -->
+  <text x="48" y="46" font-family="'Courier New', monospace" font-size="10" fill="#7a9ab8" letter-spacing="4">OPEN PLAN — GROUND FLOOR — 1 : 50</text>
+  <text x="772" y="46" font-family="'Courier New', monospace" font-size="9" fill="#3a6a9a" text-anchor="end" letter-spacing="3">DWG. A-601</text>
+
+  <!-- ═══ FLOOR ═══ -->
+  <rect x="88" y="68" width="650" height="556" fill="url(#timberFloor)"/>
+
+  <!-- ═══ WALLS ═══ -->
+  <!-- Top -->
+  <rect x="76" y="56" width="674" height="18" fill="#ccd8e4" stroke="#9ab4cc" stroke-width="1"/>
+  <!-- Bottom -->
+  <rect x="76" y="610" width="674" height="18" fill="#ccd8e4" stroke="#9ab4cc" stroke-width="1"/>
+  <!-- Left — large window wall -->
+  <rect x="76" y="56" width="18" height="572" fill="#ccd8e4" stroke="#9ab4cc" stroke-width="1"/>
+  <!-- Right -->
+  <rect x="738" y="56" width="18" height="572" fill="#ccd8e4" stroke="#9ab4cc" stroke-width="1"/>
+
+  <!-- ═══ LARGE WINDOWS — left wall (floor-to-ceiling industrial) ═══ -->
+  <rect x="76" y="74" width="18" height="510" fill="url(#glassWindow)" stroke="#5a90c0" stroke-width="1.4"/>
+  <!-- Window frame divisions -->
+  <line x1="76" y1="74" x2="94" y2="74" stroke="#4a7aaa" stroke-width="1.2"/>
+  <line x1="76" y1="156" x2="94" y2="156" stroke="#4a7aaa" stroke-width="0.9"/>
+  <line x1="76" y1="238" x2="94" y2="238" stroke="#4a7aaa" stroke-width="0.9"/>
+  <line x1="76" y1="320" x2="94" y2="320" stroke="#4a7aaa" stroke-width="0.9"/>
+  <line x1="76" y1="402" x2="94" y2="402" stroke="#4a7aaa" stroke-width="0.9"/>
+  <line x1="76" y1="484" x2="94" y2="484" stroke="#4a7aaa" stroke-width="0.9"/>
+  <line x1="76" y1="584" x2="94" y2="584" stroke="#4a7aaa" stroke-width="1.2"/>
+  <!-- Window label -->
+  <text font-family="'Courier New', monospace" font-size="7" fill="#5a90c0" letter-spacing="2" transform="rotate(-90) translate(-340 72)">FLOOR-TO-CEILING WINDOWS</text>
+
+  <!-- ═══ EXPOSED CEILING GRID INDICATOR ═══ -->
+  <rect x="94" y="74" width="644" height="554" fill="none" stroke="#c0d0e0" stroke-width="0.5" stroke-dasharray="6,4" opacity="0.6"/>
+  <!-- Exposed duct runs (dashed lines showing MEP above) -->
+  <line x1="200" y1="74" x2="200" y2="628" stroke="#b0c8e0" stroke-width="2" stroke-dasharray="8,4" opacity="0.3"/>
+  <line x1="400" y1="74" x2="400" y2="628" stroke="#b0c8e0" stroke-width="2" stroke-dasharray="8,4" opacity="0.3"/>
+  <circle cx="300" cy="120" r="8" fill="none" stroke="#c0d0e0" stroke-width="0.6" stroke-dasharray="3,2"/>
+  <circle cx="300" cy="120" r="3" fill="#d8e4f0"/>
+  <circle cx="500" cy="120" r="8" fill="none" stroke="#c0d0e0" stroke-width="0.6" stroke-dasharray="3,2"/>
+  <circle cx="500" cy="120" r="3" fill="#d8e4f0"/>
+  <text x="300" y="142" font-family="'Courier New', monospace" font-size="6.5" fill="#9ab4cc" text-anchor="middle" letter-spacing="1.5">PENDANT</text>
+  <text x="500" y="142" font-family="'Courier New', monospace" font-size="6.5" fill="#9ab4cc" text-anchor="middle" letter-spacing="1.5">PENDANT</text>
+  <text x="660" y="88" font-family="'Courier New', monospace" font-size="7" fill="#9ab4cc" text-anchor="end" letter-spacing="2">EXPOSED SERVICES ABOVE</text>
+
+  <!-- ═══ LOUNGE / SOCIAL ZONE — left ═══ -->
+  <!-- Zone boundary -->
+  <rect x="94" y="250" width="380" height="370" fill="none" stroke="#9ab4cc" stroke-width="0.5" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- Rug -->
+  <rect x="110" y="360" width="260" height="180" fill="url(#rugPattern)" opacity="0.55" stroke="#5a80b0" stroke-width="0.8"/>
+
+  <!-- Blue sofa — left -->
+  <rect x="110" y="390" width="150" height="70" rx="8" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="1" filter="url(#softDrop)"/>
+  <rect x="110" y="386" width="150" height="18" rx="6" fill="#2a5a8a" stroke="#1a4a7a" stroke-width="0.8"/>
+  <!-- Sofa arms -->
+  <rect x="108" y="390" width="14" height="70" rx="5" fill="#2a5a8a" stroke="#1a4a7a" stroke-width="0.6"/>
+  <rect x="246" y="390" width="14" height="70" rx="5" fill="#2a5a8a" stroke="#1a4a7a" stroke-width="0.6"/>
+
+  <!-- Coffee table -->
+  <rect x="200" y="478" width="130" height="50" fill="#d8d0c0" stroke="#b0a888" stroke-width="0.9" filter="url(#softDrop)"/>
+  <!-- Laptop on table (rectangle) -->
+  <rect x="220" y="486" width="40" height="28" rx="2" fill="#e8e0d8" stroke="#a0a8b0" stroke-width="0.6" opacity="0.7"/>
+  <!-- Bean bag / leather ottoman -->
+  <ellipse cx="200" cy="510" rx="22" ry="18" fill="#b87040" stroke="#9a5828" stroke-width="0.9"/>
+
+  <!-- Blue accent chairs -->
+  <rect x="300" y="370" width="54" height="50" rx="10" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.9" filter="url(#softDrop)"/>
+  <rect x="300" y="366" width="54" height="14" rx="5" fill="#2a5a8a" stroke="#1a4a7a" stroke-width="0.7"/>
+  <rect x="360" y="370" width="54" height="50" rx="10" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.9" filter="url(#softDrop)"/>
+  <rect x="360" y="366" width="54" height="14" rx="5" fill="#2a5a8a" stroke="#1a4a7a" stroke-width="0.7"/>
+
+  <!-- Plants — left zone -->
+  <circle cx="140" cy="310" r="28" fill="#78a858" opacity="0.6" stroke="#508838" stroke-width="0.8"/>
+  <circle cx="140" cy="310" r="15" fill="#589040" opacity="0.65"/>
+  <!-- Planter box -->
+  <rect x="106" y="256" width="48" height="48" rx="4" fill="#8a5a38" stroke="#6a4020" stroke-width="0.8" opacity="0.8"/>
+  <text x="140" y="355" font-family="'Courier New', monospace" font-size="6.5" fill="#508838" text-anchor="middle" letter-spacing="1">LARGE PLANT</text>
+
+  <!-- Small plant left wall -->
+  <circle cx="110" cy="268" r="14" fill="#78a858" opacity="0.55" stroke="#508838" stroke-width="0.6"/>
+  <circle cx="110" cy="268" r="7" fill="#589040" opacity="0.6"/>
+
+  <!-- Zone label -->
+  <text x="200" y="280" font-family="'Courier New', monospace" font-size="10" fill="#5a80b0" text-anchor="middle" font-style="italic" opacity="0.7">Lounge Zone</text>
+  <text x="200" y="296" font-family="'Courier New', monospace" font-size="7.5" fill="#8ab0cc" text-anchor="middle" letter-spacing="2">48.6 m²</text>
+
+  <!-- ═══ KITCHEN / BAR COUNTER — centre ═══ -->
+  <!-- Counter island -->
+  <rect x="290" y="160" width="220" height="56" rx="4" fill="#6080a0" stroke="#4a6888" stroke-width="1.1" filter="url(#softDrop)"/>
+  <!-- Counter top surface detail -->
+  <rect x="292" y="162" width="216" height="52" rx="3" fill="#7090b0" stroke="none" opacity="0.5"/>
+  <!-- Bar stools (circles in front of counter) -->
+  <circle cx="320" cy="240" r="14" fill="#c8d4e0" stroke="#9ab4cc" stroke-width="0.8"/>
+  <circle cx="360" cy="240" r="14" fill="#c8d4e0" stroke="#9ab4cc" stroke-width="0.8"/>
+  <circle cx="400" cy="240" r="14" fill="#c8d4e0" stroke="#9ab4cc" stroke-width="0.8"/>
+  <circle cx="440" cy="240" r="14" fill="#c8d4e0" stroke="#9ab4cc" stroke-width="0.8"/>
+  <circle cx="480" cy="240" r="14" fill="#c8d4e0" stroke="#9ab4cc" stroke-width="0.8"/>
+  <!-- Kitchen back counter / appliances -->
+  <rect x="290" y="88" width="220" height="38" fill="#8098b0" stroke="#6080a0" stroke-width="0.9"/>
+  <!-- Fridge (dark rectangle) -->
+  <rect x="430" y="90" width="38" height="34" fill="#3a5070" stroke="#2a4060" stroke-width="0.8"/>
+  <!-- Sink -->
+  <ellipse cx="340" cy="107" rx="18" ry="11" fill="white" stroke="#8090a8" stroke-width="0.7"/>
+  <!-- Shelf above -->
+  <rect x="290" y="74" width="220" height="14" fill="#b0c0d0" stroke="#9ab0c4" stroke-width="0.6"/>
+  <!-- Zone label -->
+  <text x="400" y="145" font-family="'Courier New', monospace" font-size="9" fill="#5a7898" text-anchor="middle" letter-spacing="2">KITCHEN / BAR</text>
+  <text x="400" y="159" font-family="'Courier New', monospace" font-size="7.5" fill="#8ab0cc" text-anchor="middle" letter-spacing="2">22.4 m²</text>
+
+  <!-- ═══ MEETING ROOM / PRIVATE OFFICE — back right ═══ -->
+  <!-- Room walls (glazed partition) -->
+  <rect x="540" y="68" width="198" height="220" fill="#e8f0f8" stroke="#4a6888" stroke-width="1.4"/>
+  <!-- Glazed partition lines -->
+  <line x1="540" y1="130" x2="738" y2="130" stroke="#4a6888" stroke-width="0.7"/>
+  <!-- Door in partition -->
+  <rect x="620" y="274" width="60" height="14" fill="#e8f0f8"/>
+  <line x1="620" y1="274" x2="620" y2="288" stroke="#4a6888" stroke-width="0.7"/>
+  <line x1="680" y1="274" x2="680" y2="288" stroke="#4a6888" stroke-width="0.7"/>
+  <!-- Door swing -->
+  <path d="M620 274 Q620 240 650 237" fill="none" stroke="#7a9ab8" stroke-width="0.7" stroke-dasharray="4,2"/>
+  <line x1="620" y1="274" x2="650" y2="237" stroke="#5a7898" stroke-width="1"/>
+  <!-- Meeting table -->
+  <rect x="558" y="100" width="160" height="100" rx="8" fill="#d4e0ec" stroke="#8ab0cc" stroke-width="0.9" filter="url(#softDrop)"/>
+  <!-- Meeting chairs around table -->
+  <rect x="572" y="86" width="22" height="16" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="608" y="86" width="22" height="16" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="644" y="86" width="22" height="16" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="680" y="86" width="22" height="16" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="572" y="204" width="22" height="16" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="608" y="204" width="22" height="16" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="644" y="204" width="22" height="16" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="716" y="110" width="16" height="22" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="716" y="148" width="16" height="22" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="546" y="110" width="16" height="22" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <rect x="546" y="148" width="16" height="22" rx="4" fill="#c0d0e4" stroke="#9ab4cc" stroke-width="0.6"/>
+  <!-- Artwork/whiteboard on wall -->
+  <rect x="556" y="74" width="60" height="16" fill="#e0e8f2" stroke="#9ab4cc" stroke-width="0.5"/>
+  <text x="586" y="84" font-family="'Courier New', monospace" font-size="5.5" fill="#7a9ab8" text-anchor="middle" letter-spacing="1">BOARD</text>
+  <!-- Label -->
+  <text x="638" y="257" font-family="'Courier New', monospace" font-size="8" fill="#4a6888" text-anchor="middle" letter-spacing="2">MEETING ROOM</text>
+  <text x="638" y="270" font-family="'Courier New', monospace" font-size="7" fill="#7a9ab8" text-anchor="middle" letter-spacing="1">GLAZED PARTITION</text>
+
+  <!-- ═══ WORK / COLLABORATION TABLE — right ═══ -->
+  <rect x="554" y="360" width="180" height="80" rx="4" fill="#d4e0ec" stroke="#8ab0cc" stroke-width="0.9" filter="url(#softDrop)"/>
+  <!-- Chairs (blue shell chairs) -->
+  <rect x="570" y="340" width="28" height="22" rx="8" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.8"/>
+  <rect x="612" y="340" width="28" height="22" rx="8" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.8"/>
+  <rect x="654" y="340" width="28" height="22" rx="8" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.8"/>
+  <rect x="696" y="340" width="28" height="22" rx="8" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.8"/>
+  <rect x="570" y="440" width="28" height="22" rx="8" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.8"/>
+  <rect x="612" y="440" width="28" height="22" rx="8" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.8"/>
+  <rect x="654" y="440" width="28" height="22" rx="8" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.8"/>
+  <!-- Right-side plant -->
+  <circle cx="710" cy="490" r="20" fill="#78a858" opacity="0.55" stroke="#508838" stroke-width="0.8"/>
+  <circle cx="710" cy="490" r="10" fill="#589040" opacity="0.6"/>
+  <text x="634" y="480" font-family="'Courier New', monospace" font-size="9" fill="#5a7898" text-anchor="middle" letter-spacing="2">COLLAB TABLE</text>
+  <text x="634" y="494" font-family="'Courier New', monospace" font-size="7.5" fill="#8ab0cc" text-anchor="middle" letter-spacing="2">16.8 m²</text>
+
+  <!-- ═══ ENTRY / CORRIDOR ═══ -->
+  <rect x="540" y="560" width="198" height="50" fill="none" stroke="#9ab4cc" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="638" y="590" font-family="'Courier New', monospace" font-size="8" fill="#8ab0cc" text-anchor="middle" letter-spacing="2">ENTRY ZONE</text>
+
+  <!-- ENTRY DOOR -->
+  <rect x="610" y="610" width="80" height="18" fill="#f2f6fa"/>
+  <line x1="610" y1="610" x2="610" y2="628" stroke="#9ab4cc" stroke-width="0.7"/>
+  <line x1="690" y1="610" x2="690" y2="628" stroke="#9ab4cc" stroke-width="0.7"/>
+  <path d="M610 610 Q610 572 648 568" fill="none" stroke="#8ab0cc" stroke-width="0.7" stroke-dasharray="4,2"/>
+  <line x1="610" y1="610" x2="648" y2="568" stroke="#6a8aaa" stroke-width="1.1"/>
+  <text x="650" y="644" font-family="'Courier New', monospace" font-size="7.5" fill="#7a9ab8" text-anchor="middle" letter-spacing="2">MAIN ENTRY</text>
+
+  <!-- SECONDARY DOOR (to meeting room corridor) -->
+  <rect x="94" y="610" width="70" height="18" fill="#f2f6fa"/>
+  <line x1="94" y1="610" x2="94" y2="628" stroke="#9ab4cc" stroke-width="0.6"/>
+  <line x1="164" y1="610" x2="164" y2="628" stroke="#9ab4cc" stroke-width="0.6"/>
+  <path d="M94 610 Q94 578 126 574" fill="none" stroke="#8ab0cc" stroke-width="0.6" stroke-dasharray="3,2"/>
+  <line x1="94" y1="610" x2="126" y2="574" stroke="#6a8aaa" stroke-width="1"/>
+  <text x="129" y="644" font-family="'Courier New', monospace" font-size="7" fill="#7a9ab8" text-anchor="middle" letter-spacing="1">SERVICE</text>
+
+  <!-- ═══ OPEN ZONE LABEL ═══ -->
+  <text x="300" y="550" font-family="'Courier New', monospace" font-size="13" fill="#5a7898" text-anchor="middle" font-style="italic" opacity="0.45">Open Plan Office</text>
+  <text x="300" y="568" font-family="'Courier New', monospace" font-size="8" fill="#8ab0cc" text-anchor="middle" letter-spacing="3">TOTAL: 142.8 m²</text>
+
+  <!-- ═══ DIMENSION LINES ═══ -->
+  <line x1="76" y1="652" x2="756" y2="652" stroke="#9ab4cc" stroke-width="0.7"/>
+  <line x1="76" y1="646" x2="76" y2="658" stroke="#9ab4cc" stroke-width="0.7"/>
+  <line x1="756" y1="646" x2="756" y2="658" stroke="#9ab4cc" stroke-width="0.7"/>
+  <line x1="76" y1="628" x2="76" y2="652" stroke="#9ab4cc" stroke-width="0.4" stroke-dasharray="3,2"/>
+  <line x1="756" y1="628" x2="756" y2="652" stroke="#9ab4cc" stroke-width="0.4" stroke-dasharray="3,2"/>
+  <text x="416" y="668" font-family="'Courier New', monospace" font-size="8.5" fill="#7a9ab8" text-anchor="middle" letter-spacing="3">10,700</text>
+
+  <line x1="36" y1="74" x2="36" y2="628" stroke="#9ab4cc" stroke-width="0.7"/>
+  <line x1="30" y1="74" x2="42" y2="74" stroke="#9ab4cc" stroke-width="0.7"/>
+  <line x1="30" y1="628" x2="42" y2="628" stroke="#9ab4cc" stroke-width="0.7"/>
+  <line x1="76" y1="74" x2="36" y2="74" stroke="#9ab4cc" stroke-width="0.4" stroke-dasharray="3,2"/>
+  <line x1="76" y1="628" x2="36" y2="628" stroke="#9ab4cc" stroke-width="0.4" stroke-dasharray="3,2"/>
+  <text font-family="'Courier New', monospace" font-size="8.5" fill="#7a9ab8" text-anchor="middle" letter-spacing="3" transform="rotate(-90) translate(-351 26)">8,300</text>
+
+  <!-- Ceiling height note -->
+  <line x1="400" y1="74" x2="400" y2="56" stroke="#b0c8e0" stroke-width="0.6" stroke-dasharray="2,2"/>
+  <line x1="400" y1="56" x2="580" y2="56" stroke="#b0c8e0" stroke-width="0.6"/>
+  <text x="585" y="59" font-family="'Courier New', monospace" font-size="7" fill="#9ab8d0" letter-spacing="1.5">FFL TO SOFFIT: 3,600 (EXPOSED)</text>
+
+  <!-- NORTH ARROW -->
+  <g transform="translate(764, 110)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#9ab4cc" stroke-width="0.8"/>
+    <circle cx="0" cy="0" r="2" fill="#3a6a9a"/>
+    <polygon points="0,-14 4,7 0,3 -4,7" fill="#1a2a3a"/>
+    <polygon points="0,14 4,-7 0,-3 -4,-7" fill="#d8e8f4"/>
+    <text x="0" y="30" font-family="'Courier New', monospace" font-size="8" fill="#7a9ab8" text-anchor="middle" letter-spacing="2">N</text>
+  </g>
+
+  <!-- ═══ INFO PANEL ═══ -->
+  <text x="848" y="60" font-family="'Courier New', monospace" font-weight="bold" font-size="20" fill="#1a2a3a" letter-spacing="6">ARQON</text>
+  <text x="848" y="90" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#1a2a3a">Blueprint Loft</text>
+  <text x="848" y="112" font-family="'Courier New', monospace" font-size="9" fill="#3a6a9a" letter-spacing="3">GROUND FLOOR — OPEN PLAN WORKPLACE</text>
+  <line x1="848" y1="124" x2="1172" y2="124" stroke="#b8cce0" stroke-width="0.8"/>
+
+  <text x="848" y="146" font-family="'Courier New', monospace" font-size="8" fill="#7a9ab8" letter-spacing="3">PROJECT DETAILS</text>
+  <text x="848" y="166" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan font-weight="bold" fill="#1a2a3a">Type</tspan><tspan dx="14">Co-working / Studio Office</tspan></text>
+  <text x="848" y="184" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan font-weight="bold" fill="#1a2a3a">Area</tspan><tspan dx="14">142.8 m²  (1,537 sq ft)</tspan></text>
+  <text x="848" y="202" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan font-weight="bold" fill="#1a2a3a">Ceiling</tspan><tspan dx="8">3,600 mm exposed soffit</tspan></text>
+  <text x="848" y="220" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan font-weight="bold" fill="#1a2a3a">Level</tspan><tspan dx="14">Ground — loft conversion</tspan></text>
+  <text x="848" y="238" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan font-weight="bold" fill="#1a2a3a">Use Class</tspan><tspan dx="4">B1a Office / Creative</tspan></text>
+
+  <line x1="848" y1="254" x2="1172" y2="254" stroke="#d0e0f0" stroke-width="0.6"/>
+  <text x="848" y="274" font-family="'Courier New', monospace" font-size="8" fill="#7a9ab8" letter-spacing="3">KEY MATERIALS</text>
+  <text x="848" y="292" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan fill="#1a2a3a" font-weight="bold">Floor</tspan><tspan dx="14">Blonde hardwood timber</tspan></text>
+  <text x="848" y="310" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan fill="#1a2a3a" font-weight="bold">Ceiling</tspan><tspan dx="8">Exposed white-painted soffit</tspan></text>
+  <text x="848" y="328" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan fill="#1a2a3a" font-weight="bold">Partitions</tspan><tspan dx="2">Steel + glazed, charcoal frame</tspan></text>
+  <text x="848" y="346" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan fill="#1a2a3a" font-weight="bold">Walls</tspan><tspan dx="14">Smooth white plaster</tspan></text>
+  <text x="848" y="364" font-family="'Courier New', monospace" font-size="9" fill="#4a6888"><tspan fill="#1a2a3a" font-weight="bold">Soft</tspan><tspan dx="20">Navy blue upholstery, tan leather</tspan></text>
+
+  <line x1="848" y1="382" x2="1172" y2="382" stroke="#d0e0f0" stroke-width="0.6"/>
+  <text x="848" y="402" font-family="'Courier New', monospace" font-size="8" fill="#7a9ab8" letter-spacing="3">LEGEND</text>
+
+  <rect x="848" y="414" width="14" height="14" fill="#ccd8e4" stroke="#9ab4cc" stroke-width="0.8"/>
+  <text x="868" y="425" font-family="'Courier New', monospace" font-size="8" fill="#4a6888">Structural wall</text>
+
+  <rect x="848" y="436" width="14" height="14" fill="url(#glassWindow)" stroke="#5a90c0" stroke-width="1"/>
+  <text x="868" y="447" font-family="'Courier New', monospace" font-size="8" fill="#4a6888">Floor-to-ceiling windows</text>
+
+  <rect x="848" y="458" width="14" height="14" fill="#e8f0f8" stroke="#4a6888" stroke-width="1.2"/>
+  <text x="868" y="469" font-family="'Courier New', monospace" font-size="8" fill="#4a6888">Glazed partition / meeting room</text>
+
+  <rect x="848" y="480" width="14" height="14" fill="#3a6a9a" stroke="#2a5a8a" stroke-width="0.8"/>
+  <text x="868" y="491" font-family="'Courier New', monospace" font-size="8" fill="#4a6888">Seating (navy upholstery)</text>
+
+  <rect x="848" y="502" width="14" height="14" fill="url(#rugPattern)" stroke="#5a80b0" stroke-width="0.6"/>
+  <text x="868" y="513" font-family="'Courier New', monospace" font-size="8" fill="#4a6888">Area rug (blue persian)</text>
+
+  <rect x="848" y="524" width="14" height="14" fill="#78a858" opacity="0.6" stroke="#508838" stroke-width="0.7"/>
+  <text x="868" y="535" font-family="'Courier New', monospace" font-size="8" fill="#4a6888">Indoor planting</text>
+
+  <!-- Scale bar -->
+  <line x1="848" y1="554" x2="1172" y2="554" stroke="#d0e0f0" stroke-width="0.6"/>
+  <text x="848" y="574" font-family="'Courier New', monospace" font-size="8" fill="#7a9ab8" letter-spacing="3">SCALE 1 : 50</text>
+  <rect x="848" y="582" width="30" height="7" fill="#5a7898"/>
+  <rect x="878" y="582" width="30" height="7" fill="none" stroke="#5a7898" stroke-width="0.7"/>
+  <rect x="908" y="582" width="30" height="7" fill="#5a7898"/>
+  <rect x="938" y="582" width="30" height="7" fill="none" stroke="#5a7898" stroke-width="0.7"/>
+  <line x1="848" y1="580" x2="848" y2="592" stroke="#5a7898" stroke-width="0.8"/>
+  <line x1="908" y1="580" x2="908" y2="592" stroke="#5a7898" stroke-width="0.8"/>
+  <line x1="968" y1="580" x2="968" y2="592" stroke="#5a7898" stroke-width="0.8"/>
+  <text x="848" y="604" font-family="'Courier New', monospace" font-size="7" fill="#7a9ab8">0</text>
+  <text x="905" y="604" font-family="'Courier New', monospace" font-size="7" fill="#7a9ab8" text-anchor="middle">2m</text>
+  <text x="968" y="604" font-family="'Courier New', monospace" font-size="7" fill="#7a9ab8" text-anchor="middle">4m</text>
+
+  <!-- Title block -->
+  <line x1="848" y1="618" x2="1172" y2="618" stroke="#b8cce0" stroke-width="0.8"/>
+  <text x="848" y="636" font-family="'Courier New', monospace" font-size="8" fill="#7a9ab8" letter-spacing="1">Drawing No.</text>
+  <text x="848" y="650" font-family="'Courier New', monospace" font-size="9" fill="#4a6888">A-601</text>
+  <text x="980" y="636" font-family="'Courier New', monospace" font-size="8" fill="#7a9ab8">Rev.</text>
+  <text x="980" y="650" font-family="'Courier New', monospace" font-size="9" fill="#4a6888">01</text>
+  <text x="1080" y="636" font-family="'Courier New', monospace" font-size="8" fill="#7a9ab8">Date</text>
+  <text x="1080" y="650" font-family="'Courier New', monospace" font-size="9" fill="#4a6888">Feb 2025</text>
+</svg>

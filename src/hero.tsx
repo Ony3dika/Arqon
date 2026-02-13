@@ -29,7 +29,7 @@ const Hero = () => {
       {/* Bg Hero */}
       <div ref={bgRef} className="hero-bg absolute inset-0 size-full" />
       <div className="item relative z-10 flex h-full flex-col justify-around">
-        <section className="absolute bottom-10 left-0 grid grid-cols-5 gap-3 px-2 text-lg text-white/60 lg:px-3">
+        <section className="absolute bottom-10 left-0 grid grid-cols-5 gap-3 px-3 text-lg text-white/60 lg:px-3">
           <p className="col-start-1 col-end-5 md:col-start-3">
             Arqon is a full-service architecture and design studio shaping
             buildings conceived with rigor, built with care, and inhabited with
@@ -43,7 +43,7 @@ const Hero = () => {
         </section>
 
         {/* Soul */}
-        <div className="grid grid-cols-3 gap-5 gap-x-10 px-1 text-3xl lg:grid-cols-5 lg:px-3 lg:text-8xl">
+        <div className="grid grid-cols-3 gap-5 gap-x-10 border-t border-white/40 px-1 pt-10 text-3xl lg:grid-cols-5 lg:px-3 lg:text-8xl">
           <span>Where</span>
           <span className="col-start-1 lg:col-start-3 lg:col-end-5">
             Structure
