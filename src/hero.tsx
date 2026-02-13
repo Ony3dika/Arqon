@@ -1,15 +1,23 @@
-import { useRef } from "react";
-import { useGSAP } from "@gsap/react";
+import { useEffect, useRef } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import gsap from "gsap";
 
 gsap.registerPlugin(ScrollTrigger);
 
+const images = [
+  "/public/pic1.jpg",
+  "/public/pic4.jpg",
+  "/public/pic10.jpg",
+  "/public/pic9.jpg",
+];
+
 const Hero = () => {
   const bgRef = useRef<HTMLDivElement>(null);
+  const layersRef = useRef<(HTMLDivElement | null)[]>([]);
 
-  useGSAP(
-    () => {
+  useEffect(() => {
+    // Scroll-driven zoom
+    if (bgRef.current) {
       gsap.to(bgRef.current, {
         scale: 1.2,
         ease: "none",
@@ -20,14 +28,50 @@ const Hero = () => {
           scrub: true,
         },
       });
-    },
-    { dependencies: [], scope: bgRef },
-  );
+    }
+
+    // Crossfade timeline
+    const layers = layersRef.current.filter(Boolean) as HTMLDivElement[];
+    if (layers.length < 2) return;
+
+    // Start: first layer visible, rest hidden
+    gsap.set(layers[0], { opacity: 1 });
+    gsap.set(layers.slice(1), { opacity: 0 });
+
+    const tl = gsap.timeline({ repeat: -1 });
+
+    layers.forEach((_, i) => {
+      const next = (i + 1) % layers.length;
+      // Hold the current image for 4 seconds, then fade to the next over 1 second
+      tl.to(
+        layers[next],
+        { opacity: 1, duration: 1, ease: "power1.inOut" },
+        `+=${4}`,
+      ).to(layers[i], { opacity: 0, duration: 1, ease: "power1.inOut" }, "<");
+    });
+
+    return () => {
+      tl.kill();
+      ScrollTrigger.getAll().forEach((t) => t.kill());
+    };
+  }, []);
 
   return (
     <main className="relative flex h-[120vh] flex-col overflow-hidden text-white">
-      {/* Bg Hero */}
-      <div ref={bgRef} className="hero-bg absolute inset-0 size-full" />
+      {/* Bg Hero — stacked image layers */}
+      <div ref={bgRef} className="hero-bg absolute inset-0 isolate size-full">
+        {images.map((src, i) => (
+          <div
+            key={src}
+            ref={(el) => {
+              layersRef.current[i] = el;
+            }}
+            className="absolute inset-0 size-full bg-cover bg-center bg-no-repeat"
+            style={{ backgroundImage: `url(${src})` }}
+          />
+        ))}
+      </div>
+
       <div className="item relative z-10 flex h-full flex-col justify-around">
         <section className="absolute bottom-10 left-0 grid grid-cols-5 gap-3 px-3 text-lg text-white/60 lg:px-3">
           <p className="col-start-1 col-end-5 md:col-start-3">

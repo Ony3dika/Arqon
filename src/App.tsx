@@ -15,7 +15,7 @@ function App() {
 
   requestAnimationFrame(raf);
   return (
-    <main className="bg-background questrial">
+    <main className="bg-background questrial pb-10">
       <Navbar />
       <Hero />
       <Projects />

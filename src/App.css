@@ -26,18 +26,18 @@
   font-style: normal;
 }
 
-.hero-bg {
+/* .hero-bg {
   background: url("public/pic1.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   isolation: isolate;
-}
+} */
 
 .hero-bg::before {
   content: "";
   position: absolute;
-  z-index: -1;
+  z-index: 1;
   top: 0;
   left: 0;
   right: 0;
