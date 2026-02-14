@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -35,7 +35,6 @@ let projects = [
       "Floor plan: warm cream theme, ground floor showing open-plan living/dining, kitchen, pool (14×6m), sunlounger deck, staircase up. Dwg. A-401",
     date: "2025",
   },
-
   {
     name: "Blueprint Loft",
     image: office,
@@ -77,6 +76,7 @@ let projects = [
 const Projects = () => {
   gsap.registerPlugin(ScrollTrigger);
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const cursorLabel = useRef<HTMLDivElement>(null);
 
   useGSAP(() => {
     gsap.utils.toArray<HTMLDivElement>(".project").forEach((project) => {
@@ -91,22 +91,43 @@ const Projects = () => {
     });
   });
 
+  const moveCursor = (x: number, y: number) => {
+    gsap.to(cursorLabel.current, {
+      left: x,
+      top: y,
+      duration: 0.4,
+      ease: "power3",
+    });
+  };
+
+  const scaleCursor = (scale: number) => {
+    gsap.to(cursorLabel.current, {
+      scale: scale,
+      duration: 0.3,
+      opacity: scale === 0 ? 0 : 1,
+      ease: "power3",
+    });
+  };
+
   return (
-    <main className="main flex flex-col items-center gap-y-10 py-20">
+    <main id="work" className="main flex flex-col items-center gap-y-10 py-20">
       {projects.map((project, index) => (
         <section
           key={project.name}
           className="project bg-background relative isolate flex h-screen flex-col items-center justify-center gap-y-2 px-3 md:w-screen"
         >
-          <p className="major-mono absolute top-1/4 left-5 z-10 -translate-x-1/2 text-3xl font-black md:top-1/2 md:left-1/6">
+          <p className="major-mono line absolute top-1/4 left-5 z-10 -translate-x-1/2 text-3xl font-black md:top-1/2 md:left-1/6">
             {index + 1}
           </p>
 
-          <p className="major-mono pointer-events-none absolute right-3 bottom-1/4 z-20 overflow-x-clip text-end text-lg text-white opacity-70 mix-blend-difference md:top-1/2 md:w-1/4 md:-translate-y-1/2 lg:text-xl">
+          <p className="major-mono line pointer-events-none absolute right-3 bottom-1/4 z-20 overflow-x-clip text-end text-lg text-white opacity-70 mix-blend-difference md:top-1/2 md:w-1/4 md:-translate-y-1/2 lg:text-xl">
             {project.name}
           </p>
           <div
-            className="group relative cursor-pointer overflow-clip md:w-3/5"
+            className="group relative cursor-none overflow-clip md:w-3/5"
+            onMouseEnter={() => scaleCursor(1)}
+            onMouseLeave={() => scaleCursor(0)}
+            onMouseMove={(e) => moveCursor(e.clientX, e.clientY)}
             onClick={() =>
               setTimeout(() => {
                 index === hoveredIndex
@@ -137,6 +158,12 @@ const Projects = () => {
         </section>
       ))}
       <div className="h-screen"></div>
+      <div
+        ref={cursorLabel}
+        className="pointer-events-none fixed top-0 left-0 z-50 flex size-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-background text-black opacity-0 major-mono"
+      >
+        click
+      </div>
     </main>
   );
 };

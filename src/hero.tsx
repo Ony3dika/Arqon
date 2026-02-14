@@ -91,20 +91,20 @@ const Hero = () => {
 
       <div className="item relative z-10 flex h-full flex-col justify-around">
         <section className="absolute bottom-10 left-0 grid grid-cols-5 gap-3 px-3 text-lg text-white/60 lg:px-3">
-          <p className="col-start-1 col-end-5 md:col-start-3">
+          <p className="line col-start-1 col-end-5 md:col-start-3">
             Arqon is a full-service architecture and design studio shaping
             buildings conceived with rigor, built with care, and inhabited with
             meaning.
           </p>
 
-          <p className="col-start-1 col-end-1 hidden lg:block">
+          <p className="line col-start-1 col-end-1 hidden lg:block">
             We work at the intersection of form, function, and the human
             experience.
           </p>
         </section>
 
         {/* Soul */}
-        <div className="relative grid grid-cols-3 gap-5 gap-x-10 px-1 text-4xl lg:grid-cols-5 pt-5 lg:px-3 lg:text-8xl">
+        <div className="relative grid grid-cols-3 gap-5 gap-x-10 px-1 pt-5 text-4xl lg:grid-cols-5 lg:px-3 lg:text-8xl">
           {/* Line Trace */}
           <div
             ref={lineRef}
@@ -113,12 +113,14 @@ const Hero = () => {
           />
           <div className="absolute top-0 left-0 h-px w-screen bg-white/40" />
 
-          <span>Where</span>
-          <span className="col-start-1 col-end-5 lg:col-start-3">
+          <span className="line">Where</span>
+          <span className="line col-start-1 col-end-5 lg:col-start-3">
             Structure <span className="inline lg:hidden">Meets </span>
           </span>
-          <span className="col-start-5 hidden lg:block">Meets </span>
-          <span className="text-primary col-start-1 lg:col-start-2">Soul</span>
+          <span className="line col-start-5 hidden lg:block">Meets </span>
+          <span className="text-primary line col-start-1 lg:col-start-2">
+            Soul
+          </span>
         </div>
       </div>
     </main>
