@@ -124,7 +124,7 @@ const Projects = () => {
             {project.name}
           </p>
           <div
-            className="group relative cursor-none overflow-clip md:w-3/5"
+            className="group relative cursor-none overflow-clip w-full md:w-3/5"
             onMouseEnter={() => scaleCursor(1)}
             onMouseLeave={() => scaleCursor(0)}
             onMouseMove={(e) => moveCursor(e.clientX, e.clientY)}
@@ -137,7 +137,7 @@ const Projects = () => {
             }
           >
             <img
-              className={`project-img transition-all duration-500 ease-in-out group-hover:scale-105 ${
+              className={`project-img transition-all duration-500 ease-in-out h-full w-full object-cover group-hover:scale-105 ${
                 hoveredIndex === index ? "opacity-0" : "opacity-100"
               }`}
               src={project.image}
