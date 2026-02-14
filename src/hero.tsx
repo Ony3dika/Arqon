@@ -1,15 +1,14 @@
 import { useEffect, useRef } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import gsap from "gsap";
+import pic1 from "/public/pic1.jpg";
+import pic4 from "/public/pic4.jpg";
+import pic10 from "/public/pic10.jpg";
+import pic9 from "/public/pic9.jpg";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const images = [
-  "/public/pic1.jpg",
-  "/public/pic4.jpg",
-  "/public/pic10.jpg",
-  "/public/pic9.jpg",
-];
+const images = [pic1, pic4, pic10, pic9];
 
 const Hero = () => {
   const bgRef = useRef<HTMLDivElement>(null);
