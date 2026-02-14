@@ -104,7 +104,8 @@ const Hero = () => {
         </section>
 
         {/* Soul */}
-        <div className="relative grid grid-cols-3 gap-5 gap-x-10 px-1 text-3xl lg:grid-cols-5 lg:px-3 lg:text-8xl">
+        <div className="relative grid grid-cols-3 gap-5 gap-x-10 px-1 text-4xl lg:grid-cols-5 pt-5 lg:px-3 lg:text-8xl">
+          {/* Line Trace */}
           <div
             ref={lineRef}
             className="absolute top-0 left-0 h-px bg-white"
@@ -113,11 +114,11 @@ const Hero = () => {
           <div className="absolute top-0 left-0 h-px w-screen bg-white/40" />
 
           <span>Where</span>
-          <span className="col-start-1 lg:col-start-3 lg:col-end-5">
-            Structure
+          <span className="col-start-1 col-end-5 lg:col-start-3">
+            Structure <span className="inline lg:hidden">Meets </span>
           </span>
-          <span className="col-start-2 lg:col-start-5">Meets </span>
-          <span className="text-primary col-start-2 lg:col-start-2">Soul</span>
+          <span className="col-start-5 hidden lg:block">Meets </span>
+          <span className="text-primary col-start-1 lg:col-start-2">Soul</span>
         </div>
       </div>
     </main>

@@ -96,12 +96,24 @@ const Projects = () => {
       {projects.map((project, index) => (
         <section
           key={project.name}
-          className="project bg-background flex h-screen flex-col items-end justify-center gap-y-2 px-3 md:w-3/5"
+          className="project bg-background relative isolate flex h-screen flex-col items-center justify-center gap-y-2 px-3 md:w-screen"
         >
+          <p className="major-mono absolute top-1/4 left-5 z-10 -translate-x-1/2 text-3xl font-black md:top-1/2 md:left-1/6">
+            {index + 1}
+          </p>
+
+          <p className="major-mono pointer-events-none absolute right-3 bottom-1/4 z-20 overflow-x-clip text-end text-lg text-white opacity-70 mix-blend-difference md:top-1/2 md:w-1/4 md:-translate-y-1/2 lg:text-xl">
+            {project.name}
+          </p>
           <div
-            className="group relative w-full overflow-clip"
-            onPointerEnter={() => setTimeout(() => setHoveredIndex(index), 200)}
-            onPointerLeave={() => setTimeout(() => setHoveredIndex(null), 200)}
+            className="group relative cursor-pointer overflow-clip md:w-3/5"
+            onClick={() =>
+              setTimeout(() => {
+                index === hoveredIndex
+                  ? setHoveredIndex(null)
+                  : setHoveredIndex(index);
+              }, 200)
+            }
           >
             <img
               className={`project-img transition-all duration-500 ease-in-out group-hover:scale-105 ${
