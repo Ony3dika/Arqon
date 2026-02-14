@@ -114,7 +114,7 @@ const Projects = () => {
       {projects.map((project, index) => (
         <section
           key={project.name}
-          className="project bg-background relative isolate flex h-screen flex-col items-center justify-center gap-y-2 px-3 md:w-screen"
+          className="project bg-background relative isolate flex h-screen flex-col items-center justify-center gap-y-2 px-3 w-screen"
         >
           <p className="major-mono line absolute top-1/4 left-5 z-10 -translate-x-1/2 text-3xl font-black md:top-1/2 md:left-1/6">
             {index + 1}
